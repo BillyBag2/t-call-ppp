@@ -3,6 +3,7 @@
     "idf.flashType": "UART",
     "idf.portWin": "COM12",
     "cSpell.words": [
+        "CONFIG_SPIRAM",
         "defconfig",
         "Espressif",
         "ESPTOOLPY_FLASHSIZ",
